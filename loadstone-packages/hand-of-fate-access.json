@@ -153,14 +153,28 @@
     {
       "step": "delete-files",
       "paths": [
+        "${gameDir}/preloader_*.log",
         "${gameDir}/BepInEx/cache/**/*",
         "${gameDir}/BepInEx/cache",
         "${gameDir}/BepInEx/patchers",
         "${gameDir}/BepInEx/LogOutput.log",
+        "${gameDir}/BepInEx/LogOutput.log.*",
         "${gameDir}/BepInEx/config/BepInEx.cfg",
         "${gameDir}/BepInEx/config",
         "${gameDir}/BepInEx/plugins",
         "${gameDir}/BepInEx"
+      ]
+    },
+    {
+      "step": "delete-files",
+      "when": {
+        "fileContains": {
+          "file": "${gameDir}/changelog.txt",
+          "text": "Upgrade Doorstop to version 4.3.0"
+        }
+      },
+      "paths": [
+        "${gameDir}/changelog.txt"
       ]
     }
   ]
