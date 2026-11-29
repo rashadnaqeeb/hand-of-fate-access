@@ -77,7 +77,8 @@ namespace HandOfFateAccess.Localization {
 				GlossaryChest = "Truhensignal, eine Truhe oder liegendes Gold oder Essen, hingehen sammelt es ein, in Fallenräumen antwortet es auf die Ortungstaste",
 				GlossaryExit = "Ausgangssignal, hingehen schließt das Level ab, beendet auch einen Bosskampf",
 				GlossaryRecharge = "Aufladung, eine Waffen- oder Artefaktfähigkeit ist wieder bereit, Waffe links, Artefakt rechts",
-				PluginLoadedFormat = "Hand of Fate Zugang Version {0} geladen"
+				PluginLoadedFormat = "Hand of Fate Zugang Version {0} geladen",
+				UpdateAvailable = "Deine Mod ist veraltet. Bitte starte das Installationsprogramm.",
 			};
 		}
 	}

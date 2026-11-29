@@ -77,7 +77,8 @@ namespace HandOfFateAccess.Localization {
 				GlossaryChest = "宝箱ビーコン、宝箱または落ちている金貨や食料、歩いて近づくと回収、罠部屋ではロケーターキーに応答",
 				GlossaryExit = "出口ビーコン、そこまで歩くとレベル終了、ボス戦も終わる",
 				GlossaryRecharge = "リチャージ、武器またはアーティファクトのアビリティが再び使用可能、武器は左、アーティファクトは右",
-				PluginLoadedFormat = "ハンドオブフェイト・アクセス バージョン{0} 読み込み完了"
+				PluginLoadedFormat = "ハンドオブフェイト・アクセス バージョン{0} 読み込み完了",
+				UpdateAvailable = "MODが最新ではありません。インストーラーを実行してください。",
 			};
 		}
 	}

@@ -77,7 +77,8 @@ namespace HandOfFateAccess.Localization {
 				GlossaryChest = "상자 신호음, 상자 또는 떨어진 금화나 음식, 걸어가면 획득, 함정 방에서는 위치 탐지 키에 응답",
 				GlossaryExit = "출구 신호음, 걸어가면 레벨 완료, 보스전도 종료",
 				GlossaryRecharge = "재충전, 무기 또는 아티팩트 능력이 다시 준비됨, 무기는 왼쪽, 아티팩트는 오른쪽",
-				PluginLoadedFormat = "Hand of Fate 액세스 버전 {0} 로드됨"
+				PluginLoadedFormat = "Hand of Fate 액세스 버전 {0} 로드됨",
+				UpdateAvailable = "모드가 최신 버전이 아닙니다. 설치 프로그램을 실행하세요.",
 			};
 		}
 	}

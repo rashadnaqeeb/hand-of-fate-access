@@ -78,6 +78,7 @@ namespace HandOfFateAccess.Localization {
 				GlossaryExit = "Balise de sortie, rejoignez-la pour finir le niveau, termine aussi un combat de boss",
 				GlossaryRecharge = "Recharge, une capacité d'arme ou d'artefact est de nouveau prête, arme à gauche, artefact à droite",
 				PluginLoadedFormat = "Hand of Fate Accès version {0} chargé",
+				UpdateAvailable = "Votre mod n'est pas à jour. Veuillez lancer l'installateur.",
 			};
 		}
 	}

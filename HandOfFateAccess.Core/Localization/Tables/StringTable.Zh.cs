@@ -78,6 +78,7 @@ namespace HandOfFateAccess.Localization {
 				GlossaryExit = "出口信标，走过去完成关卡，也可结束首领战",
 				GlossaryRecharge = "充能，武器或神器技能再次就绪，武器在左，神器在右",
 				PluginLoadedFormat = "命运之手无障碍，版本 {0} 已加载",
+				UpdateAvailable = "你的模组已过时。请运行安装程序。",
 			};
 		}
 	}

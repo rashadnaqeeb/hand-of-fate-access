@@ -77,7 +77,8 @@ namespace HandOfFateAccess.Localization {
 				GlossaryChest = "Segnale forziere, un forziere oppure oro o cibo a terra, raggiungilo per raccogliere, nelle stanze di trappole risponde al tasto localizzatore",
 				GlossaryExit = "Segnale uscita, raggiungilo per completare il livello, termina anche uno scontro col boss",
 				GlossaryRecharge = "Ricarica, un'abilità di arma o artefatto è di nuovo pronta, arma a sinistra, artefatto a destra",
-				PluginLoadedFormat = "Hand of Fate Accesso versione {0} caricato"
+				PluginLoadedFormat = "Hand of Fate Accesso versione {0} caricato",
+				UpdateAvailable = "La tua mod non è aggiornata. Avvia il programma di installazione.",
 			};
 		}
 	}

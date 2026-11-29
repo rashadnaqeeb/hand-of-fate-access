@@ -263,5 +263,11 @@ namespace HandOfFateAccess.Localization {
 		// using the game's own official localized title for "Hand of Fate" in the
 		// target language, followed by that language's word for "Access".
 		public string PluginLoadedFormat = "Hand of Fate Access version {0} loaded";
+
+		// Spoken once per session on the main menu when a newer release of the mod is
+		// published. "the installer" is the mod manager the player installed the mod with
+		// (it may carry a different brand name, so the generic word is used); running it
+		// again updates the mod. Translate "the installer" as a plain generic noun.
+		public string UpdateAvailable = "Your mod is out of date. Please run the installer.";
 	}
 }

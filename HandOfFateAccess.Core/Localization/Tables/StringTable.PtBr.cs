@@ -78,6 +78,7 @@ namespace HandOfFateAccess.Localization {
 				GlossaryExit = "Sinal de saída, caminhe até ele para terminar a estância, também encerra uma luta de chefe",
 				GlossaryRecharge = "Recarga, uma habilidade de arma ou artefato está pronta de novo, arma à esquerda, artefato à direita",
 				PluginLoadedFormat = "Hand of Fate Acesso versão {0} carregado",
+				UpdateAvailable = "Seu mod está desatualizado. Execute o instalador.",
 			};
 		}
 	}

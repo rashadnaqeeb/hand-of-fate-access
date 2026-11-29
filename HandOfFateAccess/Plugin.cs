@@ -16,6 +16,7 @@ using HandOfFateAccess.Resources;
 using HandOfFateAccess.Screens;
 using HandOfFateAccess.Speech;
 using HandOfFateAccess.UI;
+using HandOfFateAccess.Updates;
 using HandOfFateAccess.Util;
 using HarmonyLib;
 using UnityEngine;
@@ -63,6 +64,7 @@ namespace HandOfFateAccess {
 		private GambitStatusSpeech _gambitStatus;
 		private GambitWatcher _gambit;
 		private MapCursor _mapCursor;
+		private UpdateCheck _updateCheck;
 		private bool _wasOnMap;
 		private GameObject _lastMapSelection;
 
@@ -104,6 +106,10 @@ namespace HandOfFateAccess {
 				_progressWatcher.Pump();
 				PumpFocus();
 				PumpMapScope();
+				// After the focus pump, so on the frame it fires the notice queues behind
+				// anything the menu itself said.
+				if (_updateCheck.Pump(_screenWatcher.Stack.Top == ScreenId.MainMenu))
+					SpeechPipeline.SpeakQueued(Strings.UpdateAvailable);
 			}
 
 			// Input is pumped with the audio tier, not the speech tier: the enemy locator
@@ -259,6 +265,16 @@ namespace HandOfFateAccess {
 			// trimmed to major.minor.build so the trailing revision .0 is not read out.
 			SpeechPipeline.SpeakInterrupt(Strings.PluginLoaded(assembly.GetName().Version.ToString(3)));
 			InstallPatches();
+
+			// Once per session, ask GitHub for the newest release off the main thread; a
+			// newer one is spoken once at the main menu (see UpdateCheck). Started only
+			// with speech up, since speaking is all it does. WinHTTP, not the managed
+			// stack, makes the request: this Mono cannot reach api.github.com's TLS 1.2.
+			_updateCheck = new UpdateCheck(
+				() => WinHttpGet.Fetch(UpdateCheck.ReleaseHost, UpdateCheck.ReleasePath, UpdateCheck.UserAgent),
+				PluginVersion,
+				new StopwatchClock());
+			_updateCheck.Start();
 
 			_screenWatcher = new GameScreenWatcher();
 			_screenWatcher.Install();

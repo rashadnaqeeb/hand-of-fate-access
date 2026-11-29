@@ -78,6 +78,7 @@ namespace HandOfFateAccess.Localization {
 				GlossaryExit = "Kijáratjelző, sétálj oda a szint befejezéséhez, a főellenség elleni harcot is lezárja",
 				GlossaryRecharge = "Újratöltés, egy fegyver- vagy ereklyeképesség újra használható, fegyver balra, ereklye jobbra",
 				PluginLoadedFormat = "Hand of Fate Hozzáférés {0} verzió betöltve",
+				UpdateAvailable = "A modod elavult. Kérlek, futtasd a telepítőt.",
 			};
 		}
 	}
