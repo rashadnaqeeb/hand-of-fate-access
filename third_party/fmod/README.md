@@ -18,7 +18,7 @@ must be downloaded once by hand and dropped in here.
 ## What to copy here
 
 From the installed SDK (default `C:\Program Files (x86)\FMOD SoundSystem\FMOD Studio API Windows`).
-This repo is vendored against **FMOD 2.03.20**.
+This repo is vendored against **FMOD 2.03.15**.
 
 - `api\core\lib\x86\fmod.dll`  ->  `third_party\fmod\lib\x86\fmod.dll`
   The 32-bit runtime. The game is x86, so the x86 dll is required (not x64). Use the release
