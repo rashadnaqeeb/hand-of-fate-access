@@ -6,6 +6,8 @@ New changes go under Unreleased as they are made; the release skill rolls that s
 
 ## Unreleased
 
+## 1.2.1 - 2026-11-29
+
 - The mod installs and updates through the Loadstone mod manager.
 - The mod tells you when an update is out.
 
