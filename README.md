@@ -12,7 +12,7 @@ A mod that makes Hand of Fate (the original game) playable without sight. Everyt
 
 The easiest way to install is [Loadstone](https://github.com/bradjrenshaw/loadstone), an accessible mod manager for screen-reader accessibility mods:
 
-1. Download `RashadsAccessMods.exe`, a Loadstone build for my mods, from its **[latest release](https://github.com/rashadnaqeeb/loadstone-registry/releases/latest)** and run it. Windows SmartScreen may warn that the file is unrecognized, because it isn't signed: choose More info, then Run anyway. Use this build: Loadstone's own 0.1.0 release and other Loadstone builds, such as the Darkvision installer, don't list Hand of Fate Access.
+1. Download `RashadsAccessMods.exe`, a Loadstone build for my mods, from its **[latest release](https://github.com/rashadnaqeeb/loadstone-registry/releases/latest)** and run it. Windows SmartScreen may warn that the file is unrecognized, because it isn't signed: choose More info, then Run anyway.
 2. Choose Hand of Fate Access in the list of mods and press Install. Loadstone finds your Steam copy of the game on its own.
 3. Press Launch in Loadstone. Shortly after the game starts, the mod speaks its name and version, which confirms the install worked.
 
